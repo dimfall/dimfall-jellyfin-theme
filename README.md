@@ -52,6 +52,17 @@ mobile apps, and on TVs that use the web client.
 **Pin a version.** Use `@0.1.1`, not `@main` or `@latest`: a pinned version never changes under
 you, and an update is a choice you make by changing the number. The releases list what changed.
 
+**Or always the newest release.** This line follows every release by itself, within about ten
+minutes of it (served by GitHub Pages from this repository):
+
+```css
+@import url("https://dimfall.github.io/dimfall-jellyfin-theme/dist/dimfall.min.css");
+```
+
+It also follows a major version, which may rename a custom property or an add-on: if you set
+your own `--df-…` colours, pin instead. The add-ons work the same way, for example
+`https://dimfall.github.io/dimfall-jellyfin-theme/dist/addons/up-next.css`.
+
 One person only: the same line under **Settings → Display → Custom CSS** applies it to that
 account in that browser. People who prefer Jellyfin's own look can turn on **Disable server-provided
 custom CSS** there.
