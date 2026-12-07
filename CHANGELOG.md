@@ -3,6 +3,15 @@
 Every release of the Dimfall theme for Jellyfin. Versions follow semantic versioning: a minor
 version adds or restyles, a patch fixes, a major one changes a custom property or an add-on's name.
 
+## 0.1.1 (2026-12-07)
+
+- The header has no bar or edge any more: at the top of a page it is only a shade from the top of
+  the screen, so the home hero and backdrops run up to the edge; on scrolling, glass fades in
+  behind the buttons and feathers out downward instead of ending on a line. Browsers without
+  scroll timelines keep the glass; with reduced transparency and in the TV layout the solid bar
+  stays.
+- The audio, video and subtitle choices have room inside their fields.
+
 ## 0.1.0 (2026-12-07)
 
 The first release.

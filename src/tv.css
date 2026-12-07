@@ -16,6 +16,14 @@
   backdrop-filter: none;
 }
 
+.layout-tv .skinHeader-withBackground:not(.osdHeader, .semiTransparent) {
+  background-image: none;
+}
+
+.layout-tv .skinHeader-withBackground:not(.osdHeader, .semiTransparent)::before {
+  content: none;
+}
+
 /* The focused poster: Jellyfin's lift, timed by the tokens, with an amber ring and a glow. */
 .layout-tv .card.show-animation .cardBox {
   transition: transform var(--df-duration-base) var(--df-ease-standard);

@@ -5,7 +5,7 @@
 Jellyfin in the look of [Dimfall](https://github.com/dimfall/dimfall), the film and series tracker. The
 house lights go down on every title: its backdrop runs under the header and dims into the page,
 the poster lifts out of it beside the title logo, and Play is one warm amber pill. Graphite
-surfaces, condensed titles, a glass header and short, calm motion everywhere else.
+surfaces, condensed titles, an edgeless glass header and short, calm motion everywhere else.
 
 It is custom CSS: one line in your server's settings, nothing to install, and your Jellyfin stays
 fully usable with a keyboard, a remote or a screen reader.
@@ -43,13 +43,13 @@ In Jellyfin, as an administrator:
 Paste this line, with the version you want, and save:
 
 ```css
-@import url("https://cdn.jsdelivr.net/gh/dimfall/dimfall-jellyfin-theme@0.1.0/dist/dimfall.min.css");
+@import url("https://cdn.jsdelivr.net/gh/dimfall/dimfall-jellyfin-theme@0.1.1/dist/dimfall.min.css");
 ```
 
 Reload the page (Ctrl+F5). It applies to everyone on the server, on the web, in the desktop and
 mobile apps, and on TVs that use the web client.
 
-**Pin a version.** Use `@0.1.0`, not `@main` or `@latest`: a pinned version never changes under
+**Pin a version.** Use `@0.1.1`, not `@main` or `@latest`: a pinned version never changes under
 you, and an update is a choice you make by changing the number. The releases list what changed.
 
 One person only: the same line under **Settings → Display → Custom CSS** applies it to that
@@ -87,7 +87,7 @@ their colours. There is one dark look, like Dimfall's.
 Everything takes its values from custom properties. Override them after the import line:
 
 ```css
-@import url("https://cdn.jsdelivr.net/gh/dimfall/dimfall-jellyfin-theme@0.1.0/dist/dimfall.min.css");
+@import url("https://cdn.jsdelivr.net/gh/dimfall/dimfall-jellyfin-theme@0.1.1/dist/dimfall.min.css");
 
 :root {
   --df-accent: #8fb4d9;
@@ -124,7 +124,7 @@ Optional, each one line after the theme:
 | `dist/addons/library-names.css` | Shows the libraries' names under their pictures on the home screen again, for pictures you made without the name in them (Jellyfin's own pictures have it, so the theme does not repeat it) |
 
 ```css
-@import url("https://cdn.jsdelivr.net/gh/dimfall/dimfall-jellyfin-theme@0.1.0/dist/addons/up-next.css");
+@import url("https://cdn.jsdelivr.net/gh/dimfall/dimfall-jellyfin-theme@0.1.1/dist/addons/up-next.css");
 ```
 
 ## Plugins

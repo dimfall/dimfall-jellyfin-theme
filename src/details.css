@@ -301,6 +301,17 @@
   margin-block-end: var(--df-space-2);
 }
 
+/*
+ * Jellyfin draws these fields with no room inside, so a field's text touches its edge. Every value
+ * gets the same inset: a choice you can change sits in its field with room around the text and
+ * clear of the arrow, and a fixed one (a single track, drawn without an edge) starts at the same
+ * place, so the values still line up in one column.
+ */
+#itemDetailPage .trackSelections .selectContainer .detailTrackSelect {
+  padding-block: 0.25em;
+  padding-inline: 0.75em 2.2em;
+}
+
 /* Sections (seasons, episodes, cast, more like this) with the app's section titles. */
 .detailVerticalSection .sectionTitle,
 #itemDetailPage .sectionTitle {

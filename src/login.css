@@ -101,3 +101,8 @@ html:has(#loginPage:not(.hide)) .MuiAppBar-root.MuiAppBar-positionFixed {
   backdrop-filter: none;
   box-shadow: none;
 }
+
+html:has(#loginPage:not(.hide)) .skinHeader::before,
+html:has(#loginPage:not(.hide)) .MuiAppBar-root.MuiAppBar-positionFixed::before {
+  content: none;
+}
